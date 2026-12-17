@@ -32,5 +32,5 @@ jobs:
           context: .
           file: ./dockerfile
           push: true
-          platforms: linux/amd64
+          platforms: linux/amd64,linux/arm64
           tags: dimozone/benthos-plugin:${{ steps.slug.outputs.sha7 }}, dimozone/benthos-plugin:latest
